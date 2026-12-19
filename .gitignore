@@ -8,3 +8,6 @@ inbox/*
 
 # private reference notes, source links, and screenshots
 private/
+
+# generation logs carry local paths - never publish
+works/**/prompts/*.log
