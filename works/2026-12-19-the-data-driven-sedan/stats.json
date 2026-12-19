@@ -1,0 +1,95 @@
+{
+ "deck": "Every organisation wants one. The brochure promises a dashboard full of glowing gauges. Lift the bonnet and the surveys tell a different story: the instruments light up, but the steering was decided before anyone looked at a number.",
+ "gauge_band": "Real readings from real surveys.",
+ "gauges": [
+  {
+   "name": "Gut over data",
+   "pct": 66,
+   "read": "2/3",
+   "caption": "Around two-thirds of senior leaders would go with their gut over data-driven insight. Junior staff: 41%.",
+   "src": "Accenture &amp; Qlik, 2020 &middot; n = 9,000"
+  },
+  {
+   "name": "Trust in own analytics",
+   "pct": 35,
+   "read": "35%",
+   "caption": "of IT and business decision-makers highly trust their own organisation's analytics.",
+   "src": "KPMG / Forrester, Guardians of Trust, 2018 &middot; almost 2,200"
+  },
+  {
+   "name": "Actually data-driven",
+   "pct": 37.3,
+   "read": "37%",
+   "caption": "of large-firm data leaders say they have built a data and AI driven organisation. 2024: 48%.",
+   "src": "Bean, AI &amp; Data Leadership Benchmark, 2025 &middot; 125 firms"
+  },
+  {
+   "name": "Culture is the block",
+   "pct": 91.2,
+   "read": "91%",
+   "caption": "of those same leaders say people and culture, not technology, is the main barrier.",
+   "src": "Same 2025 survey"
+  }
+ ],
+ "callouts": {
+  "mirror": {
+   "part": "Rear-view mirror",
+   "text": "Every dashboard looks backwards."
+  },
+  "gauges": {
+   "part": "Instrument cluster",
+   "text": "Lit for everyone, read by few: 74% of workers feel overwhelmed or unhappy working with data."
+  },
+  "column": {
+   "part": "Steering column (not connected)",
+   "text": "58% of executives made their last big decision on intuition, experience or others' advice. PwC / EIU, 2014."
+  },
+  "horn": {
+   "part": "Horn",
+   "text": "The loudest voice steers. 48% of workers frequently defer to gut feeling over data."
+  },
+  "axle": {
+   "part": "Front wheels, welded straight",
+   "text": "The top 10% most numerate adults solved a data problem 75% of the time. When the answer clashed with their politics: 57%."
+  }
+ },
+ "specs": [
+  [
+   "Engine",
+   "Prior conviction, single cylinder"
+  ],
+  [
+   "Transmission",
+   "Fully automatic confirmation"
+  ],
+  [
+   "Steering",
+   "Optional, not connected"
+  ],
+  [
+   "Instruments",
+   "As many dashboards as you like"
+  ],
+  [
+   "Fuel",
+   "The quarterly slide deck"
+  ],
+  [
+   "Warranty",
+   "Void if a number changes the plan"
+  ]
+ ],
+ "test_drive": [
+  "Before the meeting, write down the number that would change the decision, and the threshold.",
+  "Name who has agreed, in advance, to turn the wheel if it crosses.",
+  "Afterwards, log whether the data changed anything. If it never has, it is a passenger."
+ ],
+ "sources": [
+  "Accenture &amp; Qlik, The Human Impact of Data Literacy, 2020 (Opinium, 9,000 workers, 9 countries; gut figures are self-report)",
+  "KPMG, Guardians of Trust, 2018 (Forrester, almost 2,200 decision-makers)",
+  "R. Bean, 2025 AI &amp; Data Leadership Executive Benchmark Survey (125 Fortune 1000 and global firms; leaders' self-assessment; table figures 37.3% and 91.2%)",
+  "PwC with the Economist Intelligence Unit, Gut &amp; Gigabytes, 2014 (1,135 executives)",
+  "Kahan, Peters, Dawson &amp; Slovic, Motivated Numeracy and Enlightened Self-Government, Behavioural Public Policy 1(1), 2017 (1,111 US adults)",
+  "Specifications are satire. Gauge needles are computed from these figures in build.py"
+ ]
+}

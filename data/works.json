@@ -183,6 +183,32 @@
   },
   "works": [
     {
+      "id": "2026-12-19-the-data-driven-sedan",
+      "title": "The All-New Data-Driven Sedan",
+      "date": "2026-12-19",
+      "tool": "hybrid",
+      "format": "infographic",
+      "topic": [
+        "data-driven culture",
+        "decision making",
+        "dashboards",
+        "analytics trust",
+        "confirmation bias",
+        "leadership"
+      ],
+      "style": "retro auto advertisement",
+      "inspired_by": "1950s American magazine car advertising and its phantom-view cutaway diagrams. Figures: Accenture & Qlik 2020; KPMG Guardians of Trust 2018; R. Bean 2025 AI & Data Leadership Executive Benchmark Survey; PwC / EIU Gut & Gigabytes 2014; Kahan et al. 2017",
+      "concept": "",
+      "prompt": "HYBRID. Two textless rasters generated with GPT Image via codex-cli (baoyu-image-gen): prompts/01-hero-sedan.md (3:2 painted gouache car-ad hero, blank signpost) and prompts/02-cutaway-column.md (1:1 phantom-view cutaway, blank leader lines). Every word, number and gauge set in HTML/SVG by build.py from stats.json, rendered headless Chrome at 1000 CSS px, 2x. Gauge needle angles are computed from the survey figures. All figures read at source before use.",
+      "takeaway": "A dashboard reports; it does not steer. Around two-thirds of senior leaders say they would go with their gut over data, only 35% of decision-makers highly trust their own analytics, and only 37% of large-firm data leaders say they have actually built a data-driven organisation. Before the meeting, write down the number that would change the decision - and who has agreed to turn if it does.",
+      "featured": false,
+      "full": "works/2026-12-19-the-data-driven-sedan/full.png?v=f2f05bca",
+      "thumb": "works/2026-12-19-the-data-driven-sedan/thumb.webp?v=bb1eb44f",
+      "page": "works/2026-12-19-the-data-driven-sedan/",
+      "w": 2000,
+      "h": 5094
+    },
+    {
       "id": "2026-12-11-the-pilot-that-never-shipped",
       "title": "The Pilot That Never Shipped",
       "date": "2026-12-11",
