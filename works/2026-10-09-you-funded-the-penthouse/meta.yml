@@ -1,0 +1,63 @@
+title: You funded the penthouse. Nobody plumbed the building.
+date: '2026-10-09'
+tool: codex-imagegen
+format: diagram
+topic:
+- leadership
+- ai strategy
+- data engineering
+- data pipelines
+- ai budgets
+- mlops
+- technical debt
+style: cut-paper cutaway
+prompt: 'RASTER, generated with GPT Image via codex-cli (baoyu-image-gen), 2:3, variant A of two (B kept privately: its pipe stubs joined a riser down to the basement, so the building read as plumbed); all ~73 in-world words checked letter by letter at full resolution.
+
+
+  A tall portrait 2:3 INFOGRAPHIC made as a handmade CUT-PAPER DIORAMA, photographed straight on: a city apartment building cut open in cross-section like a doll''s house, built from layered coloured card and paper with visible cut edges, small paper shadows between layers, tiny folded-paper people and props. Crisp, bright, light studio photograph on a plain WHITE paper backdrop that fills the whole frame. Beautiful and informative: all facts live on signs, tags and brass plaques inside the scene.
+
+
+  THE BUILDING (most of the frame): six storeys tall and narrow. Proportion is the argument: the penthouse on top is SMALL (about one eighth of the building''s height); the floors beneath it are tall and many.
+
+
+  PENTHOUSE (top, small, lavish): warm gold and cream paper, a tiny paper chandelier, a sofa, three small executives in suits raising champagne glasses and cutting a red ribbon, all looking at a glowing gold paper sculpture on a plinth. A neat sign on the penthouse wall reads "THE MODEL". A single water tap in the penthouse kitchen drips a few drops of BLUE water. A paper banner across the roof reads "YOU FUNDED THE PENTHOUSE."
+
+
+  FOUR FLOORS BELOW (bare, unfinished): plain grey-white paper, empty concrete-like rooms, no furniture. Each floor has a small paper tag on its wall, from top to bottom: "INGEST", "CLEAN", "TRANSFORM", "MONITOR". On every floor, grey paper pipes run in from the side and STOP SHORT with open cut ends, connecting to nothing. One hanging tag on a pipe end reads "PIPE ENDS HERE".
+
+
+  STAIRWELL (running up one side of the building, through every floor): one small paper data engineer in work overalls with a name tag "DATA ENGINEER" climbs the stairs carrying two buckets full of BLUE water up toward the penthouse. A few blue drops have spilled on the steps behind them. Beside the stairs a small brass plaque reads "''THE PLUMBERS OF DATA SCIENCE'' - RAND INTERVIEWEE, 2024".
+
+
+  BASEMENT: a big round paper tank full of BLUE water labelled "RAW DATA", with a bucket next to it.
+
+
+  GROUND FLOOR LOBBY: a paper awning over the door reads "NOBODY PLUMBED THE BUILDING." On the lobby wall, three small brass plaques, each lettered clearly:
+
+  1) "ML CODE IS A SMALL FRACTION OF A REAL ML SYSTEM. - SCULLEY ET AL., NIPS 2015"
+
+  2) "BY SOME ESTIMATES, OVER 80% OF AI PROJECTS FAIL - TWICE THE RATE OF NON-AI IT. - RAND, 2024"
+
+  3) "TOP CAUSES: NO DATA TO TRAIN ON. NO INFRASTRUCTURE TO DEPLOY. - RAND, 2024"
+
+
+  COLOUR RULE: gold/cream only in the penthouse. Everything else white and pale grey paper. BLUE appears ONLY where data actually moves: the tank, the bucket water, the spilled drops, the penthouse tap. No other blue anywhere.
+
+
+  Text to render exactly and nowhere else: "YOU FUNDED THE PENTHOUSE.", "THE MODEL", "INGEST", "CLEAN", "TRANSFORM", "MONITOR", "PIPE ENDS HERE", "DATA ENGINEER", "''THE PLUMBERS OF DATA SCIENCE'' - RAND INTERVIEWEE, 2024", "RAW DATA", "NOBODY PLUMBED THE BUILDING.", and the three plaque texts above. No other words, letters or numbers anywhere.
+
+
+  Avoid: robots, glowing brains, circuit boards, neural-network nodes, server racks, icebergs, screens or dashboards, dark backgrounds, dark shadows, stock corporate photography, logos, watermark, signature.
+
+  '
+takeaway: 'Most AI budgets pay for the model and assume the building around it exists. The ML code is a small fraction of a real ML system (Sculley et al., NIPS 2015); the rest is getting data in, cleaning it, reshaping it and watching it live. RAND''s 2024 interviews with 65 practitioners put missing data and missing infrastructure among the five root causes of AI project failure - and by some estimates more than 80 percent of AI projects fail. When those floors are not built, the model still looks finished on launch night: a person is carrying the data up the stairs by hand. Price the floors, count the buckets, fund the plumbers before the opening.'
+concept: 'An AI programme as a paper apartment building cut open like a doll''s house. The money went to a small gold penthouse called THE MODEL; the four floors below - ingest, clean, transform, monitor - are bare, with pipes that stop short. One data engineer carries two buckets of blue water up the stairs from the RAW DATA tank so the penthouse tap keeps dripping. The penthouse is small on purpose: Sculley et al. drew the ML code as the small box in a vast system.'
+inspired_by: Reservoir row WL-076; Sculley et al., Hidden Technical Debt in Machine Learning Systems, NIPS 2015, Figure 1; RAND RR-A2680-1 (2024), where an interviewee calls data engineers 'the plumbers of data science'; style card SV-030 Catalogue Axonometric for the cutaway-inventory grammar
+featured: false
+look:
+  medium: cut-paper
+  ground: white
+  composition: cutaway
+  text: medium
+  aspect: '2:3'
+  type_voice: bookish-serif

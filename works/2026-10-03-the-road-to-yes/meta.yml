@@ -1,0 +1,24 @@
+title: The Road to Yes
+date: '2026-10-03'
+tool: codex-imagegen
+format: illustration
+topic:
+- ai governance
+- leadership
+- steering committee
+- decision rights
+- accountability
+- incentives
+style: vintage board game
+prompt: "RASTER, generated with GPT Image via codex-cli (baoyu-image-gen), 1:1, variant B of two (A kept privately: its pilot pawn held a red stamp, which broke red = veto); all ~59 words checked letter by letter at full resolution.\n\nA square, top-down photograph-like painting of a vintage 1960s family board game laid open on a pale butter-yellow tabletop that fills the frame edge to edge. Medium: hand-painted gouache board-game art, flat printed colour with slight misregistration and worn cardboard texture, warm and playful, light and bright overall (no dark areas, no dark background).\n\nTHE BOARD: a square game board. Around its outer edge runs a loop track of exactly 12 large square spaces plus one START corner space. The track is a CLOSED LOOP: after the last space, an arrow leads straight back to START. On each of the 12 spaces stands one small painted figurine of an office person (different ages, genders, skin tones, all in muted business clothes), and each figurine holds up a big red rubber stamp; on each of the 12 spaces the stamp mark \"NO\" is printed in red. Each space also carries its department name in bold black slab capitals. The 12 department names, in order around the loop: \"LEGAL\", \"RISK\", \"PRIVACY\", \"SECURITY\", \"PROCUREMENT\", \"FINANCE\", \"BRAND\", \"HR\", \"AUDIT\", \"COMPLIANCE\", \"ARCHITECTURE\", \"DATA\".\n\nSTART corner space reads \"START: AI PILOT\". On it stands one small cheerful wooden pawn carrying a tiny cardboard prototype box, looking at the long loop ahead.\n\nTHE CENTRE: in the middle of the board, on an island with NO track leading into it at all (clearly cut off by painted water), sits a golden finish space reading \"PRODUCTION\". On it stands one empty chair with a hanging paper tag that reads \"WHO SAYS YES?\". Above the island, big friendly board-game title lettering: \"THE ROAD TO YES\".\n\nON THE TABLE beside the board: a rules card reading exactly two lines: \"RULE 1: ANY PLAYER MAY SAY NO.\" and \"RULE 2: NO PLAYER MAY SAY YES.\" A face-up chance card reading \"SAYING NO COSTS NOTHING. SAYING YES COSTS YOUR NAME.\" The corner of the game box lid, with a small printed plaque reading \"VETOCRACY - F. FUKUYAMA, 2014\". A pair of dice.\n\nText to render exactly and nowhere else: \"THE ROAD TO YES\", \"START: AI PILOT\", \"PRODUCTION\", \"WHO SAYS YES?\", the 12 department names, \"NO\" (12 times, one per space), \"RULE 1: ANY PLAYER MAY SAY NO.\", \"RULE 2: NO PLAYER MAY SAY YES.\", \"SAYING NO COSTS NOTHING. SAYING YES COSTS YOUR NAME.\", \"VETOCRACY - F. FUKUYAMA, 2014\". No other words, numbers or letters anywhere.\n\nAvoid: robots, glowing brains, circuit boards, neural-network nodes, sci-fi blue glow, stock corporate photography, real board-game brand names or logos (no Monopoly look-alike branding), watermark, signature, dark backgrounds."
+takeaway: 'An AI steering committee where every seat can veto and no seat owns the yes is not slow, it is closed. Each reviewer is blamed for a yes that goes wrong and never for a no that quietly kills value, so every rational seat says no. Fix the rules of the game, not the players: name one person who can say yes, and make a no carry a reason and a cost.'
+concept: The AI steering committee painted as a vintage family board game. Twelve department figurines stand on a closed loop track, each holding up a red NO stamp; the last space sends the AI pilot back to START. PRODUCTION sits on an island in the middle that no track reaches, with an empty chair tagged "WHO SAYS YES?". The rules card says it plainly - any player may say no, no player may say yes.
+inspired_by: Francis Fukuyama's term "vetocracy" (Political Order and Political Decay, 2014) - and the gallery's own 2026-07-15 storybook, The Minds of Modern AI, as the taste benchmark for building a world rather than a diagram
+featured: false
+look:
+  medium: gouache
+  ground: full-bleed-colour
+  composition: game-board
+  text: medium
+  aspect: '1:1'
+  type_voice: slab-display

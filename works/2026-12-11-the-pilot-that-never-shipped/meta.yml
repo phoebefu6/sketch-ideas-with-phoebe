@@ -1,0 +1,73 @@
+title: The Pilot That Never Shipped
+date: '2026-12-11'
+tool: codex-imagegen
+format: illustration
+topic:
+- leadership
+- ai strategy
+- ai pilots
+- proof of concept
+- pilot purgatory
+- ai adoption
+- field guide
+style: aged specimen plate (field guide engraving)
+prompt: 'RASTER, generated with GPT Image via codex-cli (baoyu-image-gen), 3:2. Round 1 (two variants) drew 24 eggs against a 23 label and was rejected; round 2 added an explicit empty 24th compartment. Variant d staged (23 eggs counted at crop); variant c rejected (26 eggs). All ~53 in-world words checked letter by letter.
+
+
+  A landscape 3:2 antique natural-history field guide plate, like a page from a 19th-century naturalist''s folio, drawn as a fine copperplate engraving: crisp black-brown line and cross-hatching dominate, with only sparse, restrained hand-tinting. Ground is aged, foxed parchment paper with faint tide marks and a thin engraved double-rule border. Light, airy, never dark.
+
+
+  SUBJECT: a newly described species of small bird, "the pilot that never shipped". The bird is plump and proud, its folded wings are made of stacked presentation slides, it wears a tiny conference lanyard, and it perches on an open laptop that is showing a demo. Draw it large at the left-centre, in profile, like a specimen portrait.
+
+
+  HABITAT VIGNETTE behind the bird (engraved, lightly tinted): a glass-walled innovation lab like a Victorian terrarium - beanbags, a whiteboard covered in sticky notes, a ping-pong table, fairy lights. A small naturalist in a tweed jacket kneels at the edge with a notebook, observing.
+
+
+  LIFE-CYCLE STRIP across the lower right, read left to right, drawn as a museum egg-collection drawer and a flight path:
+
+  1. An open wooden specimen drawer with 24 round compartments in three neat rows of 8. The LAST compartment (far right of the bottom row) is EMPTY: bare wood, no egg, no shell, nothing in it. The other 23 compartments each hold one egg, so the drawer holds exactly 23 eggs. Twenty of those eggs are dull grey and unhatched. Exactly three eggs, in the bottom row just left of the empty compartment, are cracked open with a chick climbing out.
+
+  2. Above the drawer, those three young birds take off: exactly TWO fly up and away strongly toward the upper right corner; ONE has fallen and lies on its back on the drawer''s edge.
+
+
+  PREDATOR BORDER along the bottom edge: four small engraved predators in a row, each with a tiny label on a ribbon beneath it - a heron standing in murky water, a snake knotted into a tangle of old cables, a fox carrying a large coin purse, and an empty birdcage with its door open.
+
+
+  LETTERING - engraved copperplate capitals in the old-book style, set as plate furniture and labels on objects. Render EXACTLY these words, spelled exactly, and no other text anywhere:
+
+  - Top banner ribbon: "PLATE I · THE PILOT THAT NEVER SHIPPED"
+
+  - Small italic under the banner: "Pilotus demonstratus"
+
+  - A specimen tag tied to the bird''s leg with string: "HABITAT: INNOVATION LAB · DIET: DEMOS · LIFESPAN: ONE BUDGET CYCLE"
+
+  - Brass label on the drawer front: "23 EGGS LAID (POCs)"
+
+  - Small tag beside the three hatched eggs: "3 HATCH (PRODUCTION)"
+
+  - Small tag beside the two flying birds: "62% OF LAUNCHES FLY"
+
+  - Small caption under the whole life-cycle strip: "FEWER THAN 1 IN 10 MEETS ITS GOALS"
+
+  - The four predator ribbons, in order: "DIRTY DATA", "LEGACY SYSTEMS", "COST", "NO SKILLS"
+
+  - A small source cartouche in the lower right corner: "SOURCE: IDC FERS SURVEY 2024 · ASIA/PACIFIC"
+
+
+  Colour: parchment, sepia-black ink, faded sage green and dusty blue tinting on the habitat and the bird; ONE accent colour, a muted vermilion, used ONLY on the two birds that fly away (their breasts). Nothing else is vermilion.
+
+
+  Avoid: robots, glowing brains, circuit boards, neon, holograms, dark backgrounds, modern flat vector look, photoreal rendering, extra words, misspellings, watermarks, signatures, living-artist imitation.
+
+  '
+takeaway: 'In IDC''s 2024 Asia/Pacific survey, 23 AI proofs of concept produced 3 production launches, and 62% of those launches were called successful - fewer than 1 in 10 POCs met its predefined goals. The reasons named are not inside the pilot: data quality, integration with existing systems, cost and missing skills. Fix the habitat before laying more eggs.'
+concept: 'AI pilot purgatory drawn as Plate I of a naturalist field guide: Pilotus demonstratus, a proud bird with slide-deck wings perched on a demo laptop in a terrarium-like innovation lab. A museum egg drawer holds 23 eggs (POCs); 3 hatch (production); 2 fly away in vermilion (successful), 1 falls. Four predators along the border are the surveyed reasons pilots die.'
+inspired_by: Reservoir row WL-085 (series S5 field guide plates); IDC 2024 FERS Survey Wave 4 via Lenovo/IDC CIO Playbook 2025 (APJ, n=900) p.7; style card SV-037 Aged Specimen Plate
+featured: false
+look:
+  medium: engraving
+  ground: aged-foxed-parchment
+  composition: specimen
+  text: medium
+  aspect: '3:2'
+  type_voice: engraved-copperplate-caps

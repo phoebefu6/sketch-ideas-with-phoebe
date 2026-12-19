@@ -183,6 +183,33 @@
   },
   "works": [
     {
+      "id": "2026-12-11-the-pilot-that-never-shipped",
+      "title": "The Pilot That Never Shipped",
+      "date": "2026-12-11",
+      "tool": "codex-imagegen",
+      "format": "illustration",
+      "topic": [
+        "leadership",
+        "ai strategy",
+        "ai pilots",
+        "proof of concept",
+        "pilot purgatory",
+        "ai adoption",
+        "field guide"
+      ],
+      "style": "aged specimen plate (field guide engraving)",
+      "inspired_by": "Reservoir row WL-085 (series S5 field guide plates); IDC 2024 FERS Survey Wave 4 via Lenovo/IDC CIO Playbook 2025 (APJ, n=900) p.7; style card SV-037 Aged Specimen Plate",
+      "concept": "AI pilot purgatory drawn as Plate I of a naturalist field guide: Pilotus demonstratus, a proud bird with slide-deck wings perched on a demo laptop in a terrarium-like innovation lab. A museum egg drawer holds 23 eggs (POCs); 3 hatch (production); 2 fly away in vermilion (successful), 1 falls. Four predators along the border are the surveyed reasons pilots die.",
+      "prompt": "RASTER, generated with GPT Image via codex-cli (baoyu-image-gen), 3:2. Round 1 (two variants) drew 24 eggs against a 23 label and was rejected; round 2 added an explicit empty 24th compartment. Variant d staged (23 eggs counted at crop); variant c rejected (26 eggs). All ~53 in-world words checked letter by letter.\n\nA landscape 3:2 antique natural-history field guide plate, like a page from a 19th-century naturalist's folio, drawn as a fine copperplate engraving: crisp black-brown line and cross-hatching dominate, with only sparse, restrained hand-tinting. Ground is aged, foxed parchment paper with faint tide marks and a thin engraved double-rule border. Light, airy, never dark.\n\nSUBJECT: a newly described species of small bird, \"the pilot that never shipped\". The bird is plump and proud, its folded wings are made of stacked presentation slides, it wears a tiny conference lanyard, and it perches on an open laptop that is showing a demo. Draw it large at the left-centre, in profile, like a specimen portrait.\n\nHABITAT VIGNETTE behind the bird (engraved, lightly tinted): a glass-walled innovation lab like a Victorian terrarium - beanbags, a whiteboard covered in sticky notes, a ping-pong table, fairy lights. A small naturalist in a tweed jacket kneels at the edge with a notebook, observing.\n\nLIFE-CYCLE STRIP across the lower right, read left to right, drawn as a museum egg-collection drawer and a flight path:\n1. An open wooden specimen drawer with 24 round compartments in three neat rows of 8. The LAST compartment (far right of the bottom row) is EMPTY: bare wood, no egg, no shell, nothing in it. The other 23 compartments each hold one egg, so the drawer holds exactly 23 eggs. Twenty of those eggs are dull grey and unhatched. Exactly three eggs, in the bottom row just left of the empty compartment, are cracked open with a chick climbing out.\n2. Above the drawer, those three young birds take off: exactly TWO fly up and away strongly toward the upper right corner; ONE has fallen and lies on its back on the drawer's edge.\n\nPREDATOR BORDER along the bottom edge: four small engraved predators in a row, each with a tiny label on a ribbon beneath it - a heron standing in murky water, a snake knotted into a tangle of old cables, a fox carrying a large coin purse, and an empty birdcage with its door open.\n\nLETTERING - engraved copperplate capitals in the old-book style, set as plate furniture and labels on objects. Render EXACTLY these words, spelled exactly, and no other text anywhere:\n- Top banner ribbon: \"PLATE I \u00b7 THE PILOT THAT NEVER SHIPPED\"\n- Small italic under the banner: \"Pilotus demonstratus\"\n- A specimen tag tied to the bird's leg with string: \"HABITAT: INNOVATION LAB \u00b7 DIET: DEMOS \u00b7 LIFESPAN: ONE BUDGET CYCLE\"\n- Brass label on the drawer front: \"23 EGGS LAID (POCs)\"\n- Small tag beside the three hatched eggs: \"3 HATCH (PRODUCTION)\"\n- Small tag beside the two flying birds: \"62% OF LAUNCHES FLY\"\n- Small caption under the whole life-cycle strip: \"FEWER THAN 1 IN 10 MEETS ITS GOALS\"\n- The four predator ribbons, in order: \"DIRTY DATA\", \"LEGACY SYSTEMS\", \"COST\", \"NO SKILLS\"\n- A small source cartouche in the lower right corner: \"SOURCE: IDC FERS SURVEY 2024 \u00b7 ASIA/PACIFIC\"\n\nColour: parchment, sepia-black ink, faded sage green and dusty blue tinting on the habitat and the bird; ONE accent colour, a muted vermilion, used ONLY on the two birds that fly away (their breasts). Nothing else is vermilion.\n\nAvoid: robots, glowing brains, circuit boards, neon, holograms, dark backgrounds, modern flat vector look, photoreal rendering, extra words, misspellings, watermarks, signatures, living-artist imitation.\n",
+      "takeaway": "In IDC's 2024 Asia/Pacific survey, 23 AI proofs of concept produced 3 production launches, and 62% of those launches were called successful - fewer than 1 in 10 POCs met its predefined goals. The reasons named are not inside the pilot: data quality, integration with existing systems, cost and missing skills. Fix the habitat before laying more eggs.",
+      "featured": false,
+      "full": "works/2026-12-11-the-pilot-that-never-shipped/full.png?v=49f06690",
+      "thumb": "works/2026-12-11-the-pilot-that-never-shipped/thumb.webp?v=dff6808f",
+      "page": "works/2026-12-11-the-pilot-that-never-shipped/",
+      "w": 1536,
+      "h": 1024
+    },
+    {
       "id": "2026-10-16-titles-die-learners-climb",
       "title": "Titles die. Learners keep climbing.",
       "date": "2026-10-16",
@@ -206,6 +233,59 @@
       "page": "works/2026-10-16-titles-die-learners-climb/",
       "w": 1448,
       "h": 1072
+    },
+    {
+      "id": "2026-10-09-you-funded-the-penthouse",
+      "title": "You funded the penthouse. Nobody plumbed the building.",
+      "date": "2026-10-09",
+      "tool": "codex-imagegen",
+      "format": "diagram",
+      "topic": [
+        "leadership",
+        "ai strategy",
+        "data engineering",
+        "data pipelines",
+        "ai budgets",
+        "mlops",
+        "technical debt"
+      ],
+      "style": "cut-paper cutaway",
+      "inspired_by": "Reservoir row WL-076; Sculley et al., Hidden Technical Debt in Machine Learning Systems, NIPS 2015, Figure 1; RAND RR-A2680-1 (2024), where an interviewee calls data engineers 'the plumbers of data science'; style card SV-030 Catalogue Axonometric for the cutaway-inventory grammar",
+      "concept": "An AI programme as a paper apartment building cut open like a doll's house. The money went to a small gold penthouse called THE MODEL; the four floors below - ingest, clean, transform, monitor - are bare, with pipes that stop short. One data engineer carries two buckets of blue water up the stairs from the RAW DATA tank so the penthouse tap keeps dripping. The penthouse is small on purpose: Sculley et al. drew the ML code as the small box in a vast system.",
+      "prompt": "RASTER, generated with GPT Image via codex-cli (baoyu-image-gen), 2:3, variant A of two (B kept privately: its pipe stubs joined a riser down to the basement, so the building read as plumbed); all ~73 in-world words checked letter by letter at full resolution.\n\nA tall portrait 2:3 INFOGRAPHIC made as a handmade CUT-PAPER DIORAMA, photographed straight on: a city apartment building cut open in cross-section like a doll's house, built from layered coloured card and paper with visible cut edges, small paper shadows between layers, tiny folded-paper people and props. Crisp, bright, light studio photograph on a plain WHITE paper backdrop that fills the whole frame. Beautiful and informative: all facts live on signs, tags and brass plaques inside the scene.\n\nTHE BUILDING (most of the frame): six storeys tall and narrow. Proportion is the argument: the penthouse on top is SMALL (about one eighth of the building's height); the floors beneath it are tall and many.\n\nPENTHOUSE (top, small, lavish): warm gold and cream paper, a tiny paper chandelier, a sofa, three small executives in suits raising champagne glasses and cutting a red ribbon, all looking at a glowing gold paper sculpture on a plinth. A neat sign on the penthouse wall reads \"THE MODEL\". A single water tap in the penthouse kitchen drips a few drops of BLUE water. A paper banner across the roof reads \"YOU FUNDED THE PENTHOUSE.\"\n\nFOUR FLOORS BELOW (bare, unfinished): plain grey-white paper, empty concrete-like rooms, no furniture. Each floor has a small paper tag on its wall, from top to bottom: \"INGEST\", \"CLEAN\", \"TRANSFORM\", \"MONITOR\". On every floor, grey paper pipes run in from the side and STOP SHORT with open cut ends, connecting to nothing. One hanging tag on a pipe end reads \"PIPE ENDS HERE\".\n\nSTAIRWELL (running up one side of the building, through every floor): one small paper data engineer in work overalls with a name tag \"DATA ENGINEER\" climbs the stairs carrying two buckets full of BLUE water up toward the penthouse. A few blue drops have spilled on the steps behind them. Beside the stairs a small brass plaque reads \"'THE PLUMBERS OF DATA SCIENCE' - RAND INTERVIEWEE, 2024\".\n\nBASEMENT: a big round paper tank full of BLUE water labelled \"RAW DATA\", with a bucket next to it.\n\nGROUND FLOOR LOBBY: a paper awning over the door reads \"NOBODY PLUMBED THE BUILDING.\" On the lobby wall, three small brass plaques, each lettered clearly:\n1) \"ML CODE IS A SMALL FRACTION OF A REAL ML SYSTEM. - SCULLEY ET AL., NIPS 2015\"\n2) \"BY SOME ESTIMATES, OVER 80% OF AI PROJECTS FAIL - TWICE THE RATE OF NON-AI IT. - RAND, 2024\"\n3) \"TOP CAUSES: NO DATA TO TRAIN ON. NO INFRASTRUCTURE TO DEPLOY. - RAND, 2024\"\n\nCOLOUR RULE: gold/cream only in the penthouse. Everything else white and pale grey paper. BLUE appears ONLY where data actually moves: the tank, the bucket water, the spilled drops, the penthouse tap. No other blue anywhere.\n\nText to render exactly and nowhere else: \"YOU FUNDED THE PENTHOUSE.\", \"THE MODEL\", \"INGEST\", \"CLEAN\", \"TRANSFORM\", \"MONITOR\", \"PIPE ENDS HERE\", \"DATA ENGINEER\", \"'THE PLUMBERS OF DATA SCIENCE' - RAND INTERVIEWEE, 2024\", \"RAW DATA\", \"NOBODY PLUMBED THE BUILDING.\", and the three plaque texts above. No other words, letters or numbers anywhere.\n\nAvoid: robots, glowing brains, circuit boards, neural-network nodes, server racks, icebergs, screens or dashboards, dark backgrounds, dark shadows, stock corporate photography, logos, watermark, signature.\n",
+      "takeaway": "Most AI budgets pay for the model and assume the building around it exists. The ML code is a small fraction of a real ML system (Sculley et al., NIPS 2015); the rest is getting data in, cleaning it, reshaping it and watching it live. RAND's 2024 interviews with 65 practitioners put missing data and missing infrastructure among the five root causes of AI project failure - and by some estimates more than 80 percent of AI projects fail. When those floors are not built, the model still looks finished on launch night: a person is carrying the data up the stairs by hand. Price the floors, count the buckets, fund the plumbers before the opening.",
+      "featured": false,
+      "full": "works/2026-10-09-you-funded-the-penthouse/full.png?v=68e07744",
+      "thumb": "works/2026-10-09-you-funded-the-penthouse/thumb.webp?v=3045bd9e",
+      "page": "works/2026-10-09-you-funded-the-penthouse/",
+      "w": 1024,
+      "h": 1536
+    },
+    {
+      "id": "2026-10-03-the-road-to-yes",
+      "title": "The Road to Yes",
+      "date": "2026-10-03",
+      "tool": "codex-imagegen",
+      "format": "illustration",
+      "topic": [
+        "ai governance",
+        "leadership",
+        "steering committee",
+        "decision rights",
+        "accountability",
+        "incentives"
+      ],
+      "style": "vintage board game",
+      "inspired_by": "Francis Fukuyama's term \"vetocracy\" (Political Order and Political Decay, 2014) - and the gallery's own 2026-07-15 storybook, The Minds of Modern AI, as the taste benchmark for building a world rather than a diagram",
+      "concept": "The AI steering committee painted as a vintage family board game. Twelve department figurines stand on a closed loop track, each holding up a red NO stamp; the last space sends the AI pilot back to START. PRODUCTION sits on an island in the middle that no track reaches, with an empty chair tagged \"WHO SAYS YES?\". The rules card says it plainly - any player may say no, no player may say yes.",
+      "prompt": "RASTER, generated with GPT Image via codex-cli (baoyu-image-gen), 1:1, variant B of two (A kept privately: its pilot pawn held a red stamp, which broke red = veto); all ~59 words checked letter by letter at full resolution.\n\nA square, top-down photograph-like painting of a vintage 1960s family board game laid open on a pale butter-yellow tabletop that fills the frame edge to edge. Medium: hand-painted gouache board-game art, flat printed colour with slight misregistration and worn cardboard texture, warm and playful, light and bright overall (no dark areas, no dark background).\n\nTHE BOARD: a square game board. Around its outer edge runs a loop track of exactly 12 large square spaces plus one START corner space. The track is a CLOSED LOOP: after the last space, an arrow leads straight back to START. On each of the 12 spaces stands one small painted figurine of an office person (different ages, genders, skin tones, all in muted business clothes), and each figurine holds up a big red rubber stamp; on each of the 12 spaces the stamp mark \"NO\" is printed in red. Each space also carries its department name in bold black slab capitals. The 12 department names, in order around the loop: \"LEGAL\", \"RISK\", \"PRIVACY\", \"SECURITY\", \"PROCUREMENT\", \"FINANCE\", \"BRAND\", \"HR\", \"AUDIT\", \"COMPLIANCE\", \"ARCHITECTURE\", \"DATA\".\n\nSTART corner space reads \"START: AI PILOT\". On it stands one small cheerful wooden pawn carrying a tiny cardboard prototype box, looking at the long loop ahead.\n\nTHE CENTRE: in the middle of the board, on an island with NO track leading into it at all (clearly cut off by painted water), sits a golden finish space reading \"PRODUCTION\". On it stands one empty chair with a hanging paper tag that reads \"WHO SAYS YES?\". Above the island, big friendly board-game title lettering: \"THE ROAD TO YES\".\n\nON THE TABLE beside the board: a rules card reading exactly two lines: \"RULE 1: ANY PLAYER MAY SAY NO.\" and \"RULE 2: NO PLAYER MAY SAY YES.\" A face-up chance card reading \"SAYING NO COSTS NOTHING. SAYING YES COSTS YOUR NAME.\" The corner of the game box lid, with a small printed plaque reading \"VETOCRACY - F. FUKUYAMA, 2014\". A pair of dice.\n\nText to render exactly and nowhere else: \"THE ROAD TO YES\", \"START: AI PILOT\", \"PRODUCTION\", \"WHO SAYS YES?\", the 12 department names, \"NO\" (12 times, one per space), \"RULE 1: ANY PLAYER MAY SAY NO.\", \"RULE 2: NO PLAYER MAY SAY YES.\", \"SAYING NO COSTS NOTHING. SAYING YES COSTS YOUR NAME.\", \"VETOCRACY - F. FUKUYAMA, 2014\". No other words, numbers or letters anywhere.\n\nAvoid: robots, glowing brains, circuit boards, neural-network nodes, sci-fi blue glow, stock corporate photography, real board-game brand names or logos (no Monopoly look-alike branding), watermark, signature, dark backgrounds.",
+      "takeaway": "An AI steering committee where every seat can veto and no seat owns the yes is not slow, it is closed. Each reviewer is blamed for a yes that goes wrong and never for a no that quietly kills value, so every rational seat says no. Fix the rules of the game, not the players: name one person who can say yes, and make a no carry a reason and a cost.",
+      "featured": false,
+      "full": "works/2026-10-03-the-road-to-yes/full.png?v=ad0ba9d1",
+      "thumb": "works/2026-10-03-the-road-to-yes/thumb.webp?v=4b200684",
+      "page": "works/2026-10-03-the-road-to-yes/",
+      "w": 1254,
+      "h": 1254
     },
     {
       "id": "2026-09-28-one-street-three-rulers",
@@ -234,6 +314,34 @@
       "page": "works/2026-09-28-one-street-three-rulers/",
       "w": 1024,
       "h": 1536
+    },
+    {
+      "id": "2026-09-23-three-businesses-one-number",
+      "title": "Three businesses. One number.",
+      "date": "2026-09-23",
+      "tool": "html-render",
+      "format": "isotype",
+      "topic": [
+        "nps",
+        "metrics",
+        "governance",
+        "customer experience",
+        "survey design",
+        "statistics",
+        "data decode",
+        "kpi"
+      ],
+      "style": "handmade census",
+      "inspired_by": "The Data Decode series (NPS, decoded 2026-09-09) and the peer-reviewed challenge to the metric, Keiningham, Cooil, Andreassen & Aksoy, Journal of Marketing 71(3), 2007 - SV-048 Handmade Census style DNA, first outing - Neurath's ISOTYPE rule that quantity is shown by repeating the unit, never by growing it",
+      "concept": "Net Promoter Score drawn as the hundred people it deletes. Three populations of 100, one identical stamped score, and the middle of every one of them - the 7s and 8s - drawn as hollow figures that are on the page and not in the sum. A definition of NPS is a slide; three different-looking crowds collapsing to the same integer is an argument, and it is one only a picture can make.",
+      "prompt": "DESIGN-BUILT (not prompted) - hand-authored HTML + generated inline SVG, every figure and every count computed and asserted in build.py, rendered headless Chrome at 1000x1250 CSS px with --force-device-scale-factor=2 (2000x2500, 4:5).\nSTYLE: SV-048 Handmade Census, FIRST outing, re-routed from hybrid to DESIGN-BUILD - each unit is a hand-drawn figure, here authored as seeded-wobble SVG rather than generated, so the count is exact and no label can garble. Warm paper ground, light throughout.\nMARKS: one figure = one respondent, 300 of them, all drawn, never symbolised; figure size is CONSTANT at 16x21px on every mark in every column and carries no meaning - more people is more figures, never a bigger figure; grid position = fill order only, promoters from the bottom, then the deleted middle, then detractors; the taller 27x38 cell is whitespace, not scale.\nCOLOUR: deep teal = a 9 or a 10. Oxblood = a 0 to a 6. Those two hues appear nowhere else on the sheet. The passives are drawn as UNFILLED hairline figures - present, countable, and visibly not in the sum - never struck through, because a cross would read as an error rather than a deletion. All structure is warm grey and carries no data meaning.\nTYPE: Fraunces wears the argument (title, the three identical stamps, the takeaway); Inter carries every label; IBM Plex Mono carries every count and the source line.\nMESSAGE: the score is a compression with no inverse - three populations that could not be more different report the same integer, and the arithmetic deletes up to 60 of the 100 answers on the way.",
+      "takeaway": "NPS is a subtraction: the share who answered 9 or 10, minus the share who answered 0 to 6. Every 7 and every 8 is discarded before the arithmetic. Because it is a difference of two proportions, an enormous family of distributions lands on one score - 40/60/0, 60/20/20 and 55/30/15 all report +40. One of those businesses has nobody who dislikes it and 60 answers thrown away; another is at war with a fifth of its customers. And the number is noisier than the move being reported: the variance of a difference of two proportions is [p + d - (p - d)^2] / n, so at n = 100 the 95 per cent band on that +40 is about 14 points wide either way. A three-point quarterly improvement is inside the noise. Report the three shares and the n beside the score, or stop comparing quarters.",
+      "featured": false,
+      "full": "works/2026-09-23-three-businesses-one-number/full.png?v=50b6f589",
+      "thumb": "works/2026-09-23-three-businesses-one-number/thumb.webp?v=12de7b93",
+      "page": "works/2026-09-23-three-businesses-one-number/",
+      "w": 2000,
+      "h": 2500
     },
     {
       "id": "2026-09-19-the-part-below-the-line",

@@ -1,0 +1,18 @@
+title: Three businesses. One number.
+date: 2026-09-23
+tool: html-render
+format: isotype
+topic: [nps, metrics, governance, customer experience, survey design, statistics, data decode, kpi]
+style: handmade census
+prompt: "DESIGN-BUILT (not prompted) - hand-authored HTML + generated inline SVG, every figure and every count computed and asserted in build.py, rendered headless Chrome at 1000x1250 CSS px with --force-device-scale-factor=2 (2000x2500, 4:5).\nSTYLE: SV-048 Handmade Census, FIRST outing, re-routed from hybrid to DESIGN-BUILD - each unit is a hand-drawn figure, here authored as seeded-wobble SVG rather than generated, so the count is exact and no label can garble. Warm paper ground, light throughout.\nMARKS: one figure = one respondent, 300 of them, all drawn, never symbolised; figure size is CONSTANT at 16x21px on every mark in every column and carries no meaning - more people is more figures, never a bigger figure; grid position = fill order only, promoters from the bottom, then the deleted middle, then detractors; the taller 27x38 cell is whitespace, not scale.\nCOLOUR: deep teal = a 9 or a 10. Oxblood = a 0 to a 6. Those two hues appear nowhere else on the sheet. The passives are drawn as UNFILLED hairline figures - present, countable, and visibly not in the sum - never struck through, because a cross would read as an error rather than a deletion. All structure is warm grey and carries no data meaning.\nTYPE: Fraunces wears the argument (title, the three identical stamps, the takeaway); Inter carries every label; IBM Plex Mono carries every count and the source line.\nMESSAGE: the score is a compression with no inverse - three populations that could not be more different report the same integer, and the arithmetic deletes up to 60 of the 100 answers on the way."
+takeaway: "NPS is a subtraction: the share who answered 9 or 10, minus the share who answered 0 to 6. Every 7 and every 8 is discarded before the arithmetic. Because it is a difference of two proportions, an enormous family of distributions lands on one score - 40/60/0, 60/20/20 and 55/30/15 all report +40. One of those businesses has nobody who dislikes it and 60 answers thrown away; another is at war with a fifth of its customers. And the number is noisier than the move being reported: the variance of a difference of two proportions is [p + d - (p - d)^2] / n, so at n = 100 the 95 per cent band on that +40 is about 14 points wide either way. A three-point quarterly improvement is inside the noise. Report the three shares and the n beside the score, or stop comparing quarters."
+concept: "Net Promoter Score drawn as the hundred people it deletes. Three populations of 100, one identical stamped score, and the middle of every one of them - the 7s and 8s - drawn as hollow figures that are on the page and not in the sum. A definition of NPS is a slide; three different-looking crowds collapsing to the same integer is an argument, and it is one only a picture can make."
+inspired_by: "The Data Decode series (NPS, decoded 2026-09-09) and the peer-reviewed challenge to the metric, Keiningham, Cooil, Andreassen & Aksoy, Journal of Marketing 71(3), 2007 - SV-048 Handmade Census style DNA, first outing - Neurath's ISOTYPE rule that quantity is shown by repeating the unit, never by growing it"
+featured: false
+look:
+  medium: vector-line
+  ground: cream
+  composition: grid
+  text: high
+  aspect: "4:5"
+  type_voice: bookish-serif
