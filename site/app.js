@@ -187,8 +187,8 @@
       (V.enabled
         ? '<button class="vote-btn" data-id="' + work.id + '" aria-label="Vote for ' + escapeHtml(work.title) + '">&#9829;<span class="vote-num">' + (voteN > 0 ? voteN : "") + "</span></button>"
         : "") +
-      '<figcaption class="wash"><span class="wash-take">' +
-      escapeHtml(work.takeaway || work.title) +
+      '<figcaption class="wash"><span class="wash-title">' +
+      escapeHtml(work.title) +
       '</span><span class="wash-meta">' + escapeHtml(formatLabel(work.format)) + " · " +
       escapeHtml(toolLabels[work.tool] || work.tool) + "</span></figcaption>";
     tile.addEventListener("click", event => {
